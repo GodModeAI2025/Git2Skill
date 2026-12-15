@@ -14,4 +14,4 @@ Das Repository befindet sich im Aufbau.
 
 ## Lizenz
 
-Dieses Projekt steht unter der MIT-Lizenz. Details siehe [LICENSE](LICENSE).
+Privates Forschungs- und Schulungsprojekt. Dieses Projekt steht unter der MIT-Lizenz. Details siehe [LICENSE](LICENSE).
